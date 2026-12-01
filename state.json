@@ -1,22 +1,6 @@
 {
   "active_trades": [],
-  "pending_orders": [
-    {
-      "symbol": "XAUUSD#",
-      "model": "FVG",
-      "direction": "SELL",
-      "entry": 3619.52,
-      "sl": 3632.39,
-      "tp1": 3609.52,
-      "tp2": 3599.52,
-      "tp3": 3589.52,
-      "risk_pts": 128.75225891615173,
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "created_at": "2026-12-01T20:15:35.810831+00:00"
-    }
-  ],
+  "pending_orders": [],
   "last_entry_times": {
     "XAUUSD#_Mitig": "2026-12-01T07:00:43.305387+00:00",
     "XAUUSD#_OB": "2026-12-01T17:05:33.351797+00:00"
