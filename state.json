@@ -1,22 +1,5 @@
 {
-  "active_trades": [
-    {
-      "symbol": "XAUUSD#",
-      "model": "OB",
-      "direction": "SELL",
-      "entry": 3607.76,
-      "sl": 3607.76,
-      "tp1": 3597.76,
-      "tp2": 3587.76,
-      "tp3": 3577.76,
-      "risk_pts": 105.31887536662452,
-      "tp1_hit": true,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "created_at": "2026-12-01T17:00:51.293835+00:00",
-      "entry_time": "2026-12-01T17:05:33.351797+00:00"
-    }
-  ],
+  "active_trades": [],
   "pending_orders": [],
   "last_entry_times": {
     "XAUUSD#_Mitig": "2026-12-01T07:00:43.305387+00:00",
