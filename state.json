@@ -1,21 +1,5 @@
 {
-  "active_trades": [
-    {
-      "symbol": "XAUUSD#",
-      "model": "Mitig",
-      "direction": "SELL",
-      "entry": 3641.08,
-      "sl": 3648.73,
-      "tp1": 3631.08,
-      "tp2": 3621.08,
-      "tp3": 3611.08,
-      "risk_pts": 76.48828573112041,
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "entry_time": "2026-12-01T07:00:43.305387+00:00"
-    }
-  ],
+  "active_trades": [],
   "pending_orders": [],
   "last_entry_times": {
     "XAUUSD#_Mitig": "2026-12-01T07:00:43.305387+00:00"
