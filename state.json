@@ -1,6 +1,22 @@
 {
   "active_trades": [],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "symbol": "XAUUSD#",
+      "model": "FVG",
+      "direction": "BUY",
+      "entry": 3773.7,
+      "sl": 3762.65,
+      "tp1": 3783.7,
+      "tp2": 3793.7,
+      "tp3": 3803.7,
+      "risk_pts": 110.53476991480693,
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "created_at": "2026-12-07T08:01:00.570666+00:00"
+    }
+  ],
   "last_entry_times": {},
   "last_day": "2026-12-07"
 }
