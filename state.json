@@ -17,7 +17,23 @@
       "entry_time": "2026-12-09T16:20:37.848221+00:00"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "symbol": "XAUUSD#",
+      "model": "Lunch",
+      "direction": "BUY",
+      "entry": 3784.2,
+      "sl": 3778.95,
+      "tp1": 3794.2,
+      "tp2": 3804.2,
+      "tp3": 3814.2,
+      "risk_pts": 52.5349029480185,
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "created_at": "2026-12-09T16:50:36.829282+00:00"
+    }
+  ],
   "last_entry_times": {
     "XAUUSD#_OB": "2026-12-09T13:55:31.675026+00:00",
     "XAUUSD#_2022-AM": "2026-12-09T16:20:37.848221+00:00"
