@@ -1,22 +1,6 @@
 {
   "active_trades": [],
-  "pending_orders": [
-    {
-      "symbol": "XAUUSD#",
-      "model": "SB-PM",
-      "direction": "SELL",
-      "entry": 3714.41,
-      "sl": 3722.37,
-      "tp1": 3704.41,
-      "tp2": 3694.41,
-      "tp3": 3684.41,
-      "risk_pts": 79.61914542517206,
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "created_at": "2026-12-10T19:00:51.755543+00:00"
-    }
-  ],
+  "pending_orders": [],
   "last_entry_times": {
     "XAUUSD#_FVG": "2026-12-10T13:50:32.573545+00:00"
   },
