@@ -1,8 +1,6 @@
 {
   "active_trades": [],
   "pending_orders": [],
-  "last_entry_times": {
-    "XAUUSD#_FVG": "2026-12-11T14:45:38.314117+00:00"
-  },
-  "last_day": "2026-12-11"
+  "last_entry_times": {},
+  "last_day": "2026-12-12"
 }
