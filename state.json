@@ -2,21 +2,6 @@
   "active_trades": [
     {
       "symbol": "XAUUSD#",
-      "model": "OB",
-      "direction": "BUY",
-      "entry": 3716.42,
-      "sl": 3706.32,
-      "tp1": 3726.42,
-      "tp2": 3736.42,
-      "tp3": 3746.42,
-      "risk_pts": 100.9828366828242,
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "entry_time": "2026-12-15T20:15:36.571688+00:00"
-    },
-    {
-      "symbol": "XAUUSD#",
       "model": "FVG",
       "direction": "BUY",
       "entry": 3709.3,
