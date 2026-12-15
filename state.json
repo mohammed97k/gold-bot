@@ -1,22 +1,5 @@
 {
-  "active_trades": [
-    {
-      "symbol": "XAUUSD#",
-      "model": "FVG",
-      "direction": "BUY",
-      "entry": 3709.3,
-      "sl": 3699.28,
-      "tp1": 3719.3,
-      "tp2": 3729.3,
-      "tp3": 3739.3,
-      "risk_pts": 100.19497953997416,
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "created_at": "2026-12-15T20:35:29.806301+00:00",
-      "entry_time": "2026-12-15T20:50:33.789935+00:00"
-    }
-  ],
+  "active_trades": [],
   "pending_orders": [],
   "last_entry_times": {
     "XAUUSD#_OB": "2026-12-15T20:15:36.571688+00:00",
