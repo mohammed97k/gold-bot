@@ -15,6 +15,21 @@
       "tp2_hit": false,
       "tp3_hit": false,
       "created_at": "2026-12-21T16:00:51.495105+00:00"
+    },
+    {
+      "symbol": "XAUUSD#",
+      "model": "Lunch",
+      "direction": "SELL",
+      "entry": 3652.04,
+      "sl": 3656.31,
+      "tp1": 3642.04,
+      "tp2": 3632.04,
+      "tp3": 3622.04,
+      "risk_pts": 42.78651873836225,
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "created_at": "2026-12-21T16:50:54.026251+00:00"
     }
   ],
   "last_entry_times": {},
