@@ -1,6 +1,5 @@
 {
-  "active_trades": [],
-  "pending_orders": [
+  "active_trades": [
     {
       "symbol": "XAUUSD#",
       "model": "Judas",
@@ -14,11 +13,14 @@
       "tp1_hit": false,
       "tp2_hit": false,
       "tp3_hit": false,
-      "created_at": "2026-12-22T14:30:45.379712+00:00"
+      "created_at": "2026-12-22T14:30:45.379712+00:00",
+      "entry_time": "2026-12-22T14:45:39.173217+00:00"
     }
   ],
+  "pending_orders": [],
   "last_entry_times": {
-    "XAUUSD#_OB": "2026-12-22T08:20:37.443693+00:00"
+    "XAUUSD#_OB": "2026-12-22T08:20:37.443693+00:00",
+    "XAUUSD#_Judas": "2026-12-22T14:45:39.173217+00:00"
   },
   "last_day": "2026-12-22"
 }
