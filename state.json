@@ -11,7 +11,7 @@
       "tp3": 3564.38,
       "risk_pts": 117.3421637726733,
       "tp1_hit": true,
-      "tp2_hit": false,
+      "tp2_hit": true,
       "tp3_hit": false,
       "created_at": "2026-12-22T08:00:49.816019+00:00",
       "entry_time": "2026-12-22T08:20:37.443693+00:00"
