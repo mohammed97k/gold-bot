@@ -1,22 +1,5 @@
 {
-  "active_trades": [
-    {
-      "symbol": "XAUUSD#",
-      "model": "Lunch",
-      "direction": "SELL",
-      "entry": 3593.64,
-      "sl": 3598.99,
-      "tp1": 3583.64,
-      "tp2": 3573.64,
-      "tp3": 3563.64,
-      "risk_pts": 53.4829230883588,
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "created_at": "2026-12-23T16:50:40.689571+00:00",
-      "entry_time": "2026-12-23T17:05:44.047105+00:00"
-    }
-  ],
+  "active_trades": [],
   "pending_orders": [],
   "last_entry_times": {
     "XAUUSD#_OB": "2026-12-23T08:00:47.239037+00:00",
