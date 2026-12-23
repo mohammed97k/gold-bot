@@ -1,11 +1,6 @@
 {
   "active_trades": [],
   "pending_orders": [],
-  "last_entry_times": {
-    "XAUUSD#_OB": "2026-12-22T20:30:43.874189+00:00",
-    "XAUUSD#_Judas": "2026-12-22T14:45:39.173217+00:00",
-    "XAUUSD#_Mitig": "2026-12-22T15:05:38.530895+00:00",
-    "XAUUSD#_SB-PM": "2026-12-22T19:10:38.432522+00:00"
-  },
-  "last_day": "2026-12-22"
+  "last_entry_times": {},
+  "last_day": "2026-12-23"
 }
