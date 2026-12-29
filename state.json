@@ -1,22 +1,6 @@
 {
   "active_trades": [],
-  "pending_orders": [
-    {
-      "symbol": "XAUUSD#",
-      "model": "Judas",
-      "direction": "SELL",
-      "entry": 3600.72,
-      "sl": 3609.12,
-      "tp1": 3590.72,
-      "tp2": 3580.72,
-      "tp3": 3570.72,
-      "risk_pts": 84.074335475525,
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "created_at": "2026-12-29T14:40:37.643286+00:00"
-    }
-  ],
+  "pending_orders": [],
   "last_entry_times": {
     "XAUUSD#_OB": "2026-12-29T08:00:51.745278+00:00"
   },
