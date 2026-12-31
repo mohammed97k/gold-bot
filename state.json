@@ -1,22 +1,5 @@
 {
-  "active_trades": [
-    {
-      "symbol": "XAUUSD#",
-      "model": "SB-PM",
-      "direction": "SELL",
-      "entry": 3528.72,
-      "sl": 3528.72,
-      "tp1": 3518.72,
-      "tp2": 3508.72,
-      "tp3": 3498.72,
-      "risk_pts": 101.19963366138563,
-      "tp1_hit": true,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "created_at": "2026-12-30T19:00:47.346014+00:00",
-      "entry_time": "2026-12-30T19:05:35.585433+00:00"
-    }
-  ],
+  "active_trades": [],
   "pending_orders": [],
   "last_entry_times": {
     "XAUUSD#_Judas": "2026-12-30T14:35:30.763468+00:00",
