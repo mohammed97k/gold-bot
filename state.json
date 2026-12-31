@@ -3,21 +3,6 @@
   "pending_orders": [
     {
       "symbol": "XAUUSD#",
-      "model": "OB",
-      "direction": "SELL",
-      "entry": 3573.57,
-      "sl": 3583.58,
-      "tp1": 3563.57,
-      "tp2": 3553.57,
-      "tp3": 3543.57,
-      "risk_pts": 100.08462154425615,
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "created_at": "2026-12-31T07:05:40.279251+00:00"
-    },
-    {
-      "symbol": "XAUUSD#",
       "model": "Mitig",
       "direction": "SELL",
       "entry": 3569.18,
